@@ -1,9 +1,1 @@
-# app-ads.txt
-# Authorized sellers for app advertising (app-ads.txt)
-# Replace the placeholder publisher IDs with your real IDs.
-# For Google AdMob use the format: google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
-# More info: https://iabtechlab.com/app-ads-txt-specification/
-
-google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
-# Example for another network (replace or remove):
-# example.com, 1234567890, DIRECT
+google.com, pub-3783507520610462, DIRECT, f08c47fec0942fa0
